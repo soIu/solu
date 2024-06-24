@@ -130,7 +130,7 @@
       //compassCircle.style.transform = `translate(-50%, -50%) rotate(${-compass}deg)`;
 
       if (pointDegree !== undefined) {
-        compassCircle.style.transform = `translate(-50%, -50%) rotate(${(Math.abs(pointDegree) - Math.abs(compass))}deg)`;
+        compassCircle.style.transform = `translate(-50%, -50%) rotate(${(Math.abs(pointDegree) - Math.abs(compass) - 2)}deg)`;
         if (window.ReactNativeWebView) {
           window.ReactNativeWebView.postMessage('done');
         }
